@@ -25,6 +25,13 @@ Ce dépôt doit rester **public** : une image d'un dépôt privé ne s'affiche p
 
 Autres pictos disponibles : award, clock, codexml, factory, filecheck, flask, gauge, globe, mail, mappin, microscope, percent, phone, printer, scale, server, shieldcheck, target, trendingup.
 
+`badges/` : les badges de statut de l'organigramme, fond transparent, hauteur 54 px (affichage à 18 px de haut) :
+
+| Badge | Fichier | Affichage |
+|---|---|---|
+| « Active » (pastille #e51d32, texte blanc) | active.png | width="46" height="18" |
+| « Radiée AAAA » (pastille #484a50, texte blanc), de 2000 à 2030 | radiee-AAAA.png (ex. radiee-2021.png) | width="74" height="18" |
+
 ## Utilisation
 
 Adresse d'un picto :
@@ -37,6 +44,7 @@ Dans la page HTML :
 
 ```html
 <img src="https://raw.githubusercontent.com/Inneancegit/picto-fiche-societe/main/png/building.png" width="26" height="26" alt="" style="display:block;border:0;">
+<img src="https://raw.githubusercontent.com/Inneancegit/picto-fiche-societe/main/badges/radiee-2021.png" width="74" height="18" alt="Radiée 2021" style="display:block;border:0;">
 ```
 
 ## Règles
