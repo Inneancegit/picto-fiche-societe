@@ -10,7 +10,7 @@ Ce dépôt doit rester **public** : une image d'un dépôt privé ne s'affiche p
 
 ## Contenu
 
-`png/` : les 27 pictogrammes de la charte Inneance (jeu Lucide, trait 2), en rouge #e51d32, fond transparent, 52 × 52 px (affichage à 26 × 26 px).
+`png/` : les 28 pictogrammes de la charte Inneance (jeu Lucide, trait 2), en rouge #e51d32, fond transparent, 52 × 52 px (affichage à 26 × 26 px).
 
 | Usage dans la fiche société | Fichier |
 |---|---|
@@ -18,6 +18,7 @@ Ce dépôt doit rester **public** : une image d'un dépôt privé ne s'affiche p
 | Éléments financiers | chart.png |
 | Éléments techniques | lightbulb.png |
 | Profils techniques, effectif | users.png |
+| Organigramme opérationnel | workflow.png |
 | Organigramme, nombre d'entités | network.png |
 | Chiffre d'affaires | banknote.png |
 | Salaires | wallet.png |
