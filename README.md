@@ -24,6 +24,8 @@ Ce dépôt doit rester **public** : une image d'un dépôt privé ne s'affiche p
 | Salaires | wallet.png |
 | Profils techniques (bandeau) | cpu.png |
 
+Variante blanche (#ffffff), même format, à poser uniquement sur un aplat rouge #e51d32 (indicateurs du haut de la fiche société) : blanc-banknote.png, blanc-wallet.png, blanc-users.png, blanc-cpu.png, blanc-network.png.
+
 Autres pictos disponibles : award, clock, codexml, factory, filecheck, flask, gauge, globe, mail, mappin, microscope, percent, phone, printer, scale, server, shieldcheck, target, trendingup.
 
 `badges/` : les badges de statut de l'organigramme, fond transparent, hauteur 54 px (affichage à 18 px de haut) :
