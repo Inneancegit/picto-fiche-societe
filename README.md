@@ -33,6 +33,7 @@ Autres pictos disponibles : award, clock, codexml, factory, filecheck, flask, ga
 | Badge | Fichier | Affichage |
 |---|---|---|
 | « Active » (pastille #e51d32, texte blanc) | active.png | width="46" height="18" |
+| « Active » sur carte rouge (pastille blanche, texte #e51d32) | blanc-active.png | width="46" height="18" |
 | « Radiée AAAA » (pastille #484a50, texte blanc), de 2000 à 2030 | radiee-AAAA.png (ex. radiee-2021.png) | width="74" height="18" |
 
 ## Utilisation
